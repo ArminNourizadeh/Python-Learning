@@ -31,3 +31,44 @@ Result: Even
 
 ## File
 `01-Dice-Roller.py`
+----------------------------------------------------------------------------------------------------------
+# 02 - Random Number Generator
+
+## Description
+This Python program generates random integer and floating-point numbers within a user-defined range.
+
+The user enters a starting number and an ending number, and the program generates two random values.
+
+## Concepts Used
+- `import random` – Importing the random module.
+- `input()` – Getting input from the user.
+- `int()` – Converting input into integers.
+- `random.randint()` – Generating a random integer within a specified range.
+- `random.uniform()` – Generating a random floating-point number.
+- `round()` – Rounding a number to a specified number of decimal places.
+- Variables – Storing generated random numbers.
+- Comments – Organizing and explaining code sections.
+
+## How It Works
+1. The user enters the starting number.
+2. The user enters the ending number.
+3. The program generates a random integer.
+4. The program generates a random floating-point number.
+5. The results are stored in variables.
+6. Both results are displayed.
+
+## Example Output
+
+```text
+Start: 1
+End: 10
+
+Integer: 7
+Float: 3.5821
+```
+
+*Note: The generated numbers may change each time the program runs.*
+
+## File
+`02-Random-Number-Generator.py`
+-------------------------------------------------------------------------------------------------------
