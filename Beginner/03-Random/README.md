@@ -105,3 +105,58 @@ Correct!
 
 ## File
 `03-Random-Math-Quiz.py`
+
+--------------------------------------------------------------------------------------------------------
+
+# 04 - Random Math Quiz
+
+## Description
+This Python program creates a random math quiz with 5 questions.
+
+It generates random numbers and randomly selects addition, subtraction, or multiplication. The user answers each question, and the program calculates the final score and percentage.
+
+## Concepts Used
+- `import random` – Importing the random module.
+- `random.randint()` – Generating random integers.
+- `random.choice()` – Randomly selecting a mathematical operation.
+- Lists – Storing available mathematical operators.
+- `for` loop – Repeating the quiz questions.
+- `range()` – Controlling the number of iterations.
+- `if / elif / else` – Checking mathematical operations and answers.
+- `input()` – Getting answers from the user.
+- `int()` – Converting user input into an integer.
+- `round()` – Rounding the final percentage.
+- Variables – Storing scores and calculation results.
+
+## How It Works
+1. The program initializes the score and number of questions.
+2. It generates two random numbers for each question.
+3. It randomly selects an arithmetic operation.
+4. The user enters an answer.
+5. The program checks whether the answer is correct.
+6. The score increases for each correct answer.
+7. After all questions, the program calculates the final percentage.
+8. The final score and percentage are displayed.
+
+## Example Output
+
+```text
+Question 1: What is 8 * 5?
+Your answer: 40
+Correct!
+
+Question 2: What is 12 + 6?
+Your answer: 18
+Correct!
+
+----- Result -----
+Score: 2 out of 5
+Percentage: 40.0%
+```
+
+*Note: The questions and results are random and may change each time the program runs.*
+
+## File
+`04-Random-Math-Quiz.py`
+
+------------------------------------------------------------------------------------------------------
