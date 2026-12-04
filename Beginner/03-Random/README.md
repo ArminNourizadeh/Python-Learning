@@ -72,3 +72,36 @@ Float: 3.5821
 ## File
 `02-Random-Number-Generator.py`
 -------------------------------------------------------------------------------------------------------
+
+# 03 - Random Math Quiz
+
+## Description
+This Python program generates two random numbers and randomly selects a mathematical operation (+, -, or *). The user must calculate the answer, and the program checks whether it is correct.
+
+## Concepts Used
+- `random` module
+- `random.randint()`
+- `random.choice()`
+- Lists
+- Conditional statements (`if`, `elif`, `else`)
+- User input (`input()`)
+- Type conversion (`int()`)
+- Comparison operators
+
+## How It Works
+1. Generates two random integers between 1 and 20.
+2. Randomly selects addition, subtraction, or multiplication.
+3. Calculates the correct answer.
+4. Asks the user to solve the question.
+5. Checks the user's answer and displays the result.
+
+## Example Output
+```text
+What is 8 * 5?
+Your answer: 40
+
+Correct!
+```
+
+## File
+`03-Random-Math-Quiz.py`
