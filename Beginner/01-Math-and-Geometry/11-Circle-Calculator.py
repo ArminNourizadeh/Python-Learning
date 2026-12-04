@@ -1,11 +1,13 @@
+import math
+
 print("Circle Area and Circumference Calculator\n")
 
 radius = float(input("Enter the Radius of the Circle: "))
 
 # -----------------------
 
-area = 3.14 * (radius ** 2)
-circumference = 2 * 3.14 * radius
+area = math.pi * (radius ** 2)
+circumference = 2 * math.pi * radius
 
 # -----------------------
 
