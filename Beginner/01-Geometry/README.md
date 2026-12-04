@@ -1,4 +1,4 @@
-# Math and Geometry Projects
+# Geometry Projects
 
 This folder contains beginner-level Python projects focused on mathematical calculations and geometric shapes.
 
