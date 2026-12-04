@@ -324,6 +324,52 @@ A beginner-level Python program that calculates the area and circumference of a 
 
 ---
 
+# 12 - Circle Calculator 2
+
+## Description
+This Python program calculates different properties of a circle based on a radius entered by the user.
+
+It calculates the diameter, circumference, area, and square root of the area using Python's `math` module.
+
+## Concepts Used
+- `import math` – Importing the math module.
+- `input()` – Getting input from the user.
+- `float()` – Converting input into a floating-point number.
+- `math.pi` – Using the mathematical constant Pi.
+- `math.sqrt()` – Calculating the square root.
+- Arithmetic Operators – Performing mathematical calculations.
+- `round()` – Rounding results to 4 decimal places.
+- Variables – Storing calculation results.
+
+## Formulas
+- Diameter = 2 × Radius
+- Circumference = 2 × π × Radius
+- Area = π × Radius²
+- Square Root of Area = √Area
+
+## How It Works
+1. The user enters the radius.
+2. The program calculates the diameter.
+3. It calculates the circumference and area.
+4. It calculates the square root of the area.
+5. The results are displayed with 4 decimal places.
+
+## Example Output
+
+```text
+Radius: 5
+
+Diameter: 10.0
+Circumference: 31.4159
+Area: 78.5398
+Square root of Area: 8.8623
+```
+
+## File
+`12-Circle-Calculator-2.py`
+
+---
+
 ## About This Repository
 
 Part of my Python learning journey.
