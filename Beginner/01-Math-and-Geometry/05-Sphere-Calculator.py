@@ -1,11 +1,13 @@
+import math
+
 print("Sphere Volume and Surface Area Calculator\n")
 
 radius = float(input("Enter the Radius of the Sphere: "))
 
 # -----------------------
 
-volume = (4 / 3) * 3.14 * (radius ** 3)
-surface_area = 4 * 3.14 * (radius ** 2)
+volume = (4 / 3) * math.pi * (radius ** 3)
+surface_area = 4 * math.pi * (radius ** 2)
 
 # -----------------------
 
