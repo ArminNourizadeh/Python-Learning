@@ -48,65 +48,12 @@ Square root: 5.0
 `01-math_functions_calculator.py`
 
 ------------------------------------------------------------------------------------------------
-
 # 02 - Number Analyzer
 
 ## Description
 This Python program analyzes three integers entered by the user.
 
 It finds the largest and smallest numbers, calculates their arithmetic mean, and determines the Greatest Common Divisor (GCD) and Least Common Multiple (LCM).
-
-## Concepts Used
-- `import math` – Importing the math module.
-- `input()` – Getting input from the user.
-- `int()` – Converting input into integers.
-- `max()` – Finding the largest number.
-- `min()` – Finding the smallest number.
-- `round()` – Rounding a number to a specified number of decimal places.
-- `math.gcd()` – Calculating the Greatest Common Divisor.
-- `math.lcm()` – Calculating the Least Common Multiple.
-- Arithmetic Operators – Performing mathematical calculations.
-- Variables – Storing calculation results.
-
-## Calculations
-- Largest – Finding the maximum of three numbers.
-- Smallest – Finding the minimum of three numbers.
-- Average – Calculating the arithmetic mean.
-- GCD – Finding the greatest common divisor.
-- LCM – Finding the least common multiple.
-
-## How It Works
-1. The user enters three integers.
-2. The program finds the largest and smallest numbers.
-3. It calculates the average and rounds it to 2 decimal places.
-4. It calculates the GCD and LCM.
-5. All results are displayed.
-
-## Example Output
-
-```text
-Number 1: 12
-Number 2: 18
-Number 3: 24
-
-Largest: 24
-Smallest: 12
-Average: 18.0
-GCD: 6
-LCM: 72
-```
-
-## File
-`02-number_analyzer.py`
-
---------------------------------------------------------------------------------------------------
-
-# 03 - Number Analyzer
-
-## Description
-This Python program analyzes three integers entered by the user.
-
-It finds the largest and smallest numbers, calculates their average, and determines the Greatest Common Divisor (GCD) and Least Common Multiple (LCM).
 
 ## Concepts Used
 - `import math` – Importing the math module.
@@ -130,8 +77,8 @@ It finds the largest and smallest numbers, calculates their average, and determi
 ## How It Works
 1. The user enters three integers.
 2. The program finds the largest and smallest numbers.
-3. It calculates the average and rounds it to 2 decimal places.
-4. It calculates the GCD and LCM.
+3. It calculates the arithmetic mean and rounds it to 2 decimal places.
+4. It calculates the GCD and LCM using Python's math module.
 5. All results are displayed.
 
 ## Example Output
@@ -149,4 +96,53 @@ LCM: 72
 ```
 
 ## File
-`03-number_analyzer.py`
+`02-number_analyzer.py`
+
+-------------------------------------------------------------------------------------------------------------
+### 03. BMI Calculator
+
+A beginner-level Python program that calculates Body Mass Index (BMI) using the user's weight and height.
+
+**Features:**
+- Takes weight in kilograms as input.
+- Takes height in meters as input.
+- Validates weight and height using `while` loops.
+- Calculates BMI using the standard formula.
+- Rounds the result to two decimal places.
+- Displays a BMI category based on adult BMI ranges.
+
+**Mathematical Formula:**
+
+BMI = Weight / (Height × Height)
+
+**Adult BMI Categories:**
+- Underweight: BMI < 18.5
+- Normal weight: 18.5 ≤ BMI < 25
+- Overweight: 25 ≤ BMI < 30
+- Obesity: BMI ≥ 30
+
+**Python Concepts Used:**
+- `print()`
+- `input()`
+- Variables
+- `float()`
+- `while` Loops
+- `not` Operator
+- Comparison Operators
+- Logical Operators
+- `if`, `elif`, and `else`
+- `round()`
+- Arithmetic Operators
+- Exponentiation Operator (`**`)
+
+**File:** `03-BMI-Calculator.py`
+
+---
+
+## Project Information
+
+- **Programming Language:** Python
+- **Difficulty Level:** Beginner
+- **Category:** Health and Utilities
+
+Part of my Python learning journey.
