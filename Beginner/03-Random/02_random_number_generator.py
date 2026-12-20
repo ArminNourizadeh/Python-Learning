@@ -1,14 +1,18 @@
 import random
 
-# Get the range from user
-start = int(input("Start: "))
-end = int(input("End: "))
+print("Random Number Generator")
+print("-" * 30)
 
-# Generate random numbers
-random_integer = random.randint(start, end)
-random_float = round(random.uniform(start, end), 4)
+start = int(input("Enter the start of the range: "))
+end = int(input("Enter the end of the range: "))
 
-# Display results
-print()
-print("Integer:", random_integer)
-print("Float:", random_float)
+if start > end:
+    print("Error: Start cannot be greater than end.")
+
+else:
+    random_integer = random.randint(start, end)
+    random_float = round(random.uniform(start, end), 4)
+
+    print("\nResults:")
+    print("Random integer:", random_integer)
+    print("Random decimal number:", random_float)
