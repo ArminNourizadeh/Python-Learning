@@ -58,7 +58,7 @@ A **25% discount** is applied when the total booking price reaches $750 or more.
 
 ---
 
-**Project:** Formula 1 Ticket Booking System  
+**Project:**  01 Formula 1 Ticket Booking System  
 **Language:** Python  
 **Level:** Beginner
 
