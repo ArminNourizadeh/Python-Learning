@@ -1,148 +1,88 @@
-# 01 - Math Functions Calculator
+# Math Programs
 
-## Description
-This Python program performs several mathematical operations on a number entered by the user.
+A collection of beginner-level Python programs focused on mathematical operations, number analysis, and practical calculations.
 
-It calculates the absolute value, rounded number, value rounded to two decimal places, and square root using Python's built-in functions.
+The purpose of this section is to improve mathematical problem-solving skills while learning how to implement mathematical concepts using Python.
 
-## Concepts Used
-- `input()` – Getting input from the user.
-- `float()` – Converting input into a floating-point number.
-- `abs()` – Calculating the absolute value.
-- `round()` – Rounding a number to a specified number of decimal places.
-- `pow()` – Calculating a number raised to a power.
-- Variables – Storing user input and calculation results.
-- `print()` – Displaying results.
+## Topics Practiced
 
-## Calculations
-- Absolute Value – Returns the non-negative value of a number.
-- Rounded Number – Rounds the number to the nearest integer.
-- Two Decimal Places – Rounds the number to 2 decimal places.
-- Square Root – Calculates the square root using `pow(number, 1/2)`.
+- Variables and data types
+- User input and output
+- Type conversion
+- Arithmetic operations
+- Built-in Python functions
+- The `math` module
+- Number analysis
+- Basic input validation
 
-## How It Works
-1. The user enters a number.
-2. The program calculates its absolute value.
-3. It rounds the number to the nearest integer.
-4. It rounds the number to 2 decimal places.
-5. It calculates the square root.
-6. All results are displayed.
+## Programs
 
-## Example Output
+| No. | Program | Description |
+|---|---|---|
+| 01 | Math Functions Calculator | Performs mathematical operations using Python's built-in functions and the `math` module. |
+| 02 | Three Numbers Analyzer | Analyzes three numbers by calculating their maximum, minimum, average, GCD, and LCM. |
+| 03 | BMI Formula Calculator | Calculates a numerical BMI result using weight and height. |
 
-```text
-Math Functions Calculator
+## Key Concepts
 
-Enter a number: 25
+### 1. Built-in Functions
 
-Results:
-Absolute value: 25.0
-Rounded number: 25
-Two decimal places: 25.0
-Square root: 5.0
-```
+Practicing useful Python functions such as:
 
-*Note: The square root calculation requires a non-negative number.*
-
-## File
-`01-math_functions_calculator.py`
-
-------------------------------------------------------------------------------------------------
-# 02 - Number Analyzer
-
-## Description
-This Python program analyzes three integers entered by the user.
-
-It finds the largest and smallest numbers, calculates their arithmetic mean, and determines the Greatest Common Divisor (GCD) and Least Common Multiple (LCM).
-
-## Concepts Used
-- `import math` – Importing the math module.
-- `input()` – Getting input from the user.
-- `int()` – Converting input into integers.
-- `max()` – Finding the largest number.
-- `min()` – Finding the smallest number.
-- `round()` – Rounding the average to 2 decimal places.
-- `math.gcd()` – Calculating the Greatest Common Divisor.
-- `math.lcm()` – Calculating the Least Common Multiple.
-- Arithmetic Operators – Performing mathematical calculations.
-- Variables – Storing calculation results.
-
-## Calculations
-- Largest – Finding the maximum number.
-- Smallest – Finding the minimum number.
-- Average – Calculating the arithmetic mean.
-- GCD – Finding the greatest common divisor.
-- LCM – Finding the least common multiple.
-
-## How It Works
-1. The user enters three integers.
-2. The program finds the largest and smallest numbers.
-3. It calculates the arithmetic mean and rounds it to 2 decimal places.
-4. It calculates the GCD and LCM using Python's math module.
-5. All results are displayed.
-
-## Example Output
-
-```text
-Number 1: 12
-Number 2: 18
-Number 3: 24
-
-Largest: 24
-Smallest: 12
-Average: 18.0
-GCD: 6
-LCM: 72
-```
-
-## File
-`02-number_analyzer.py`
-
--------------------------------------------------------------------------------------------------------------
-### 03. BMI Calculator
-
-A beginner-level Python program that calculates Body Mass Index (BMI) using the user's weight and height.
-
-**Features:**
-- Takes weight in kilograms as input.
-- Takes height in meters as input.
-- Validates weight and height using `while` loops.
-- Calculates BMI using the standard formula.
-- Rounds the result to two decimal places.
-- Displays a BMI category based on adult BMI ranges.
-
-**Mathematical Formula:**
-
-BMI = Weight / (Height × Height)
-
-**Adult BMI Categories:**
-- Underweight: BMI < 18.5
-- Normal weight: 18.5 ≤ BMI < 25
-- Overweight: 25 ≤ BMI < 30
-- Obesity: BMI ≥ 30
-
-**Python Concepts Used:**
-- `print()`
-- `input()`
-- Variables
-- `float()`
-- `while` Loops
-- `not` Operator
-- Comparison Operators
-- Logical Operators
-- `if`, `elif`, and `else`
+- `abs()`
 - `round()`
-- Arithmetic Operators
-- Exponentiation Operator (`**`)
+- `max()`
+- `min()`
+- `pow()`
 
-**File:** `03-BMI-Calculator.py`
+### 2. The Math Module
+
+Using Python's built-in `math` module for mathematical calculations.
+
+Examples:
+
+- `math.sqrt()`
+- `math.factorial()`
+- `math.gcd()`
+- `math.lcm()`
+- `math.pi`
+
+### 3. Number Analysis
+
+Learning how to work with multiple numbers and calculate:
+
+- Maximum value
+- Minimum value
+- Average
+- Greatest Common Divisor (GCD)
+- Least Common Multiple (LCM)
+
+## How to Run
+
+Make sure Python is installed on your computer.
+
+Navigate to this folder and run a program:
+
+```bash
+python 01_math_functions_calculator.py
+```
+
+You can also open the `.py` files using Python IDLE or another Python editor.
+
+## Notes
+
+- These programs are educational exercises.
+- The BMI program only demonstrates a mathematical formula and is not a medical assessment.
+- The programs focus on basic numeric input and do not handle every possible input error.
+
+## Learning Goals
+
+- Become more familiar with Python's built-in mathematical functions.
+- Understand how to use the `math` module.
+- Practice mathematical problem-solving through programming.
+- Learn how to analyze and compare numerical values.
+- Build a foundation for more advanced mathematical programming.
 
 ---
 
-## Project Information
-
-- **Programming Language:** Python
-- **Difficulty Level:** Beginner
-- **Category:** Health and Utilities
-
-Part of my Python learning journey.
+**Combining mathematics and programming, one problem at a time.**
